@@ -1,1 +1,1 @@
-# Radove Public Open Content
+# Radove Open Content
