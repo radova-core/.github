@@ -5,7 +5,7 @@
 
 <div align="center">
 <!-- Ganti URL di bawah ini dengan banner resmi Radova Linux -->
-<img src="https://via.placeholder.com/1200x300/0f172a/ffffff?text=RADOVA+LINUX" alt="Radova Linux Banner" width="100%" />
+<img src="[https://via.placeholder.com/1200x300/0f172a/ffffff?text=RADOVA+LINUX](https://raw.githubusercontent.com/radova-core/storage/refs/heads/main/pappers/chapter-bamboo-rope/desktop.png)" alt="Radova Linux Banner" width="100%" />
 
 
 [![Website](https://img.shields.io/badge/Website-radova.org-0f172a?style=flat-square)](https://radova.org)
